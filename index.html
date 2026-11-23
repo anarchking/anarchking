@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An e-Portfolio for Stephen Littman">
     <title>Stephen Littman e-Portfolio</title>
     <!-- CSS stylesheet -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
@@ -15,46 +16,40 @@
     <header>
         <nav class="navbar bg-black navbar-expand-lg border-bottom border-body" data-bs-theme="dark">
             <div class="container-fluid">
-                <a class="navbar-brand" href="#"></a>
+                <a class="navbar-brand" href="index.html">Stephen Littman</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
                     <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Top of page</a>
+                            <a class="nav-link active" aria-current="page" href="index.html">About</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#projects">Projects</a>
+                            <a class="nav-link" href="projects.html">Projects</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#resume">Resume</a>
+                            <a class="nav-link" href="resume.html">Resume</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#certifications">Certifications</a>
+                            <a class="nav-link" href="certs.html">Certifications</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#education">Education</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#biography">Biography</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#skills">Skills</a>
+                            <a class="nav-link" href="skills.html">Skills</a>
                         </li>
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Links</a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="https://www.linkedin.com/in/stephen-littman" target="_blank">LinkedIn</a></li>
+                                <li><a class="dropdown-item" href="https://www.linkedin.com/in/stephen-littman" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
                                 <li><hr class="dropdown-divider"></li>
-                                <li><a class="dropdown-item" href="https://github.com/anarchking" target="_blank">GitHub</a></li>
+                                <li><a class="dropdown-item" href="https://github.com/anarchking" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                                 <li><hr class="dropdown-divider"></li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                <li><a class="dropdown-item" href="https://www.youtube.com/@stephenlittman/videos" target="_blank" rel="noopener noreferrer">YouTube</a></li>
                             </ul>
                         </li>
                     </ul>
-                    <form class="d-flex" role="search">
-                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                    <form class="d-flex" role="search" id="site-search-form">
+                        <input class="form-control me-2" id="site-search" type="search" name="q" placeholder="Search" aria-label="Search portfolio" required>
                         <button class="btn btn-outline-success" type="submit">Search</button>
                     </form>
                 </div>
@@ -65,69 +60,21 @@
     <!-- Main Content -->
     <main>
         <section class="hero-container">
-            <img src="images/ME.jpg" alt="Photo of Stephen Littman" class="img-fluid rounded-circle mb-3" width="200" height="200">
+            <h1>Software Developer</h1>
+            <img src="images/StephenLittman.jpg" alt="Photo of Stephen Littman" class="img-fluid rounded-circle mb-3" width="200" height="200">
             <p>
                 CompTIA A+ certified Software Developer combining full-stack programming (Python, Django, Flask), server administration (Proxmox, Docker), and hands-on electrical manufacturing experience. Adept at problem-solving in fast-paced environments, from writing backend queries to troubleshooting 110V systems. Currently pursuing Network+ and seeking a full-time software development or systems engineering role.
             </p>
         </section>
 
-        <section id="projects">
-            <h1>Projects</h1>
-            <div class="project-cards">
-                <div class="card">
-                    <img src="images/Subclub.png" class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title">Subclub Website</h5>
-                        <p class="card-text">A kayaking club website, built with Python and the Flask framework.</p>
-                        <div class="card-actions">
-                            <a href="https://youtu.be/I2C0B-_EbtU?si=v22H_7d-y5Poe1bo" class="btn btn-primary">Demo</a>
-                            <a href="https://github.com/anarchking/Subclub-webapp-CS50-final-project" class="btn btn-secondary">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="card">
-                    <img src="images/MQTT_app.png" class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title">MQTT Android App</h5>
-                        <p class="card-text">An Android app for interacting with MQTT brokers.</p>
-                        <div class="card-actions">
-                            <a href="https://www.youtube.com/watch?v=CKmG25rpj0g&t=1s" class="btn btn-primary">Demo</a>
-                            <a href="https://github.com/anarchking/MQTT-android-app-CS50P-final-project" class="btn btn-secondary">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="card">
-                    <img src="images/List_management.png" class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title">List Management App</h5>
-                        <p class="card-text">A simple list management app for organizing tasks and notes.</p>
-                        <div class="card-actions">
-                            <a href="https://www.youtube.com/watch?v=s52GovBQQmk" class="btn btn-primary">Demo</a>
-                            <a href="https://github.com/anarchking/SDEV220Final_Project" class="btn btn-secondary">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="resume">
-            <h1>Resume</h1>
-        </section>
-
-        <section id="certifications">
-            <h1>Certifications</h1>
-        </section>
-
         <section id="education">
-            <h1>Education</h1>
+            <h2>Education</h2>
         </section>
 
         <section id="biography">
-            <h1>Biography</h1>
-        </section>
-
-        <section id="skills">
-            <h1>Skills</h1>
+            <h2>Biography</h2>
+            <p>Software Developer and CompTIA A+ certified IT professional offering a rare combination of full-stack programming, server infrastructure administration, and hands-on electrical and manufacturing experience. Background experience includes building full-stack applications in Python, Django, and Flask and deploying them directly onto self-hosted Proxmox virtual machines and Docker containers.</p>
+            <p>Proven track record of critical thinking, problem-solving, and reliability developed in fast-paced manufacturing environments, paired with training in effective communication, teamwork, and workplace professionalism. Equally comfortable writing backend database queries, troubleshooting 12V/110V electrical systems, or collaborating with community teams to lead local initiatives. Currently preparing for the CompTIA Network+ certification and seeking a full-time software development or systems engineering role to deliver immediate, practical value to a collaborative technical team.</p>
         </section>
 
     </main>
@@ -140,6 +87,7 @@
     <!-- JavaScript file -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
     <script src="script.js"></script>
+    
 </body>
 
 </html>

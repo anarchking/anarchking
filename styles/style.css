@@ -15,15 +15,27 @@ h1 {
     text-align: center;
 }
 
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
 main {
     flex: 1;
 }
 
 .hero-container {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto 1fr;
     align-items: center;
     gap: 20px;
     padding: 20px;
+}
+
+.hero-container h1 {
+    grid-column: 1 / -1;
+    text-align: center;
 }
 
 .hero-container img {
@@ -35,7 +47,6 @@ main {
 }
 
 #projects {
-    background-color: #afafaf;
     padding: 20px;
 }
 
@@ -93,16 +104,15 @@ main {
 }
 
 #certifications {
-    background-color: #afafaf;
     padding: 20px;
 }
 
 #education {
+    background-color: #afafaf;
     padding: 20px;
 }
 
 #biography {
-    background-color: #afafaf;
     padding: 20px;
 }
 
