@@ -1,4 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap');
+
 body {
+    font-family: 'Inter', sans-serif;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -7,6 +10,16 @@ body {
 
 .navbar {
     width: 100%;
+}
+
+.navbar-brand-logo {
+    height: 30px;
+    width: 35px;
+    display: block;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lora', serif;
 }
 
 h1 {
@@ -108,7 +121,7 @@ main {
 }
 
 #education {
-    background-color: #afafaf;
+    background-color: #e5e5e5;
     padding: 20px;
 }
 
@@ -121,7 +134,7 @@ main {
 }
 
 footer {
-    background-color: #afafaf;
+    background-color: #e5e5e5;
     padding: 10px;
     text-align: center;
 }
