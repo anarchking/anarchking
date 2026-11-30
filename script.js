@@ -15,7 +15,7 @@ if (searchForm) {
         const destinations = [
             { page: "projects.html", terms: ["project", "subclub", "mqtt", "android", "list", "app"] },
             { page: "resume.html", terms: ["resume", "experience", "work", "job"] },
-            { page: "certs.html", terms: ["cert", "certification", "comptia", "a+"] },
+            { page: "certifications.html", terms: ["cert", "certification", "comptia", "a+"] },
             { page: "skills.html", terms: ["skill", "skills", "python", "django", "flask", "network", "programming", "it"] },
             { page: "index.html", terms: ["about", "biography", "education", "home", "stephen"] }
         ];

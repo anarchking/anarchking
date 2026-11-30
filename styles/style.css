@@ -34,6 +34,16 @@ h2 {
     text-align: center;
 }
 
+h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+h4 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
 main {
     flex: 1;
 }
@@ -64,10 +74,9 @@ main {
 }
 
 .project-cards {
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
-    overflow-x: auto;
-    padding-bottom: 8px;
 }
 
 .card {
@@ -82,6 +91,10 @@ main {
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
+}
+
+.project-cards .card {
+    border: 2px solid #000000;
 }
 
 .card-body {
@@ -120,12 +133,41 @@ main {
     padding: 20px;
 }
 
+.certification-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.certification-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 8px ridge #b08d57;
+    background-color: #f8f5ed;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 20%);
+}
+
+@media (min-width: 768px) {
+    .certification-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 #education {
-    background-color: #e5e5e5;
     padding: 20px;
 }
 
+/*
+.education-details {
+
+}
+*/
+
 #biography {
+    background-color: #e5e5e5;
     padding: 20px;
 }
 
@@ -133,8 +175,54 @@ main {
     padding: 20px;
 }
 
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px 24px;
+    list-style: none;
+    padding-left: 0;
+}
+
+@media (min-width: 768px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 992px) {
+    .skills-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1216px) {
+    .skills-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1440px) {
+    .skills-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
+
+.skills-grid li::before {
+    content: "✓";
+    color: #198754;
+    font-weight: 1000;
+    margin-right: 6px;
+}
+
 footer {
     background-color: #e5e5e5;
     padding: 10px;
     text-align: center;
+}
+
+.footer-social-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 8px;
 }
