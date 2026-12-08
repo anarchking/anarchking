@@ -1,16 +1,23 @@
 const searchForm = document.querySelector("#site-search-form");
 
 if (searchForm) {
+    const searchInput = document.querySelector("#site-search");
+
+    searchInput.addEventListener("input", () => searchInput.setCustomValidity(""));
+
     searchForm.addEventListener("submit", (event) => {
         event.preventDefault();
 
-        const searchInput = document.querySelector("#site-search");
         const query = searchInput.value.trim().toLowerCase();
 
         if (!query) {
+            searchInput.setCustomValidity("Enter a word to search.");
+            searchInput.reportValidity();
             searchInput.focus();
             return;
         }
+
+        searchInput.setCustomValidity("");
 
         const destinations = [
             { page: "projects.html", terms: ["project", "subclub", "mqtt", "android", "list", "app"] },
