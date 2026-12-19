@@ -3,6 +3,13 @@ const searchForm = document.querySelector("#site-search-form");
 if (searchForm) {
     const searchInput = document.querySelector("#site-search");
 
+    searchInput.addEventListener("blur", () => {
+        if (!searchInput.value.trim()) {
+            searchInput.setCustomValidity("Enter a word to search.");
+            searchInput.reportValidity();
+        }
+    });
+
     searchInput.addEventListener("input", () => searchInput.setCustomValidity(""));
 
     searchForm.addEventListener("submit", (event) => {
@@ -21,16 +28,18 @@ if (searchForm) {
 
         const destinations = [
             { page: "projects.html", terms: ["project", "subclub", "mqtt", "android", "list", "app"] },
-            { page: "resume.html", terms: ["resume", "experience", "work", "job"] },
+            { page: "resume.html", terms: ["resume", "experience", "work", "job", "history"] },
             { page: "certifications.html", terms: ["cert", "certification", "comptia", "a+"] },
-            { page: "skills.html", terms: ["skill", "skills", "python", "django", "flask", "network", "programming", "it"] },
-            { page: "index.html", terms: ["about", "biography", "education", "home", "stephen"] }
+            { page: "skills.html", terms: ["skill", "skills", "python", "django", "flask", "network", "programming", "it", "database", "sql", "web"] },
+            { page: "index.html", terms: ["about", "biography", "education", "home", "stephen", "coursework", "gpa"] }
         ];
 
         const match = destinations.find((destination) =>
             destination.terms.some((term) => query.includes(term))
         );
 
-        window.location.href = match ? match.page : "index.html";
+        const target = match ? match.page : "index.html";
+        alert("Search submitted! Redirecting to " + target);
+        window.location.href = target;
     });
 }

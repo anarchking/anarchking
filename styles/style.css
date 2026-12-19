@@ -13,9 +13,21 @@ body {
 }
 
 .navbar-brand-logo {
-    height: 30px;
+    height: 35px;
     width: 35px;
     display: block;
+}
+
+.navbar-toggler {
+    min-height: 46px;
+    min-width: 46px;
+}
+
+.navbar .nav-link,
+.navbar .dropdown-item {
+    min-height: 46px;
+    display: flex;
+    align-items: center;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -160,12 +172,6 @@ main {
     padding: 20px;
 }
 
-/*
-.education-details {
-
-}
-*/
-
 #biography {
     background-color: #e5e5e5;
     padding: 20px;
@@ -210,7 +216,7 @@ main {
 .skills-grid li::before {
     content: "✓";
     color: #198754;
-    font-weight: 1000;
+    font-weight: bold;
     margin-right: 6px;
 }
 
